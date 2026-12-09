@@ -5,7 +5,7 @@ GPOS con AdmCloud. Este repositorio solo contiene los instaladores; el código f
 
 ## Descargar
 
-Cada versión está en [Releases](https://github.com/lfmendezb/IGpostAC_publish/releases), como
+Cada versión está en [Releases](https://github.com/lfmendezb/IGpostAC_Publish/releases), como
 `GSF-Sync-AdmCloud-<versión>-x64.msi`, junto con su SHA-256 en las notas.
 
 ## Instalar o actualizar
